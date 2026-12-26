@@ -1,0 +1,41 @@
+# Build outputs and generated assets
+node_modules/
+dist/
+target/
+src-tauri/gen/
+release/
+*.exe
+*.msi
+*.pdb
+*.msm
+*.zip
+*.cab
+# Local settings, development tools and secrets
+.tmp/
+.vscode/
+.idea/
+.codex/
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.log
+*.dmp
+*.tmp
+*.bak
+*.user
+*.local
+.cache/
+*.tsbuildinfo
+# User data
+*.db*
+*.sqlite*
+*.db3*
+.smartcleaner-vault-*/
+WebView2/
+EBWebView/
+Thumbs.db
+Desktop.ini
+.DS_Store
